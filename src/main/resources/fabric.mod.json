@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "soundboard",
+  "version": "1.0.0",
+  "name": "Meme Soundboard",
+  "environment": "client",
+  "entrypoints": { "client": ["sb.Soundboard"], "voicechat": ["sb.Voice"] },
+  "depends": { "minecraft": "~26.4", "fabricloader": ">=0.20.1", "fabric-api": "*", "voicechat": "*" }
+}
